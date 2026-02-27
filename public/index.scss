@@ -1,0 +1,9 @@
+.devUtilsPage {
+  .devUtilsClusterPanel + .devUtilsClusterPanel {
+    margin-top: 16px;
+  }
+
+  .devUtilsNodePanel + .devUtilsNodePanel {
+    margin-top: 12px;
+  }
+}
